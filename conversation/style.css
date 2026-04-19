@@ -1,0 +1,251 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: linear-gradient(90deg, #f2efe7, #efe6d7);
+  color: #222;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-box {
+  width: 42px;
+  height: 42px;
+  background: #1fa37a;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #666;
+  font-weight: 500;
+}
+
+nav .active {
+  background: #e4efe9;
+  padding: 6px 14px;
+  border-radius: 20px;
+  color: #1fa37a;
+}
+
+/* HERO */
+.hero {
+  margin: 20px 60px;
+  padding: 50px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #1c2d2a, #2c3d39);
+  color: white;
+}
+
+.hero .label {
+  font-size: 12px;
+  letter-spacing: 2px;
+  opacity: 0.7;
+}
+
+.hero h1 {
+  font-size: 48px;
+  max-width: 800px;
+  margin: 10px 0;
+}
+
+.hero .sub {
+  max-width: 600px;
+  opacity: 0.8;
+}
+
+/* MAIN */
+.container {
+  display: flex;
+  gap: 30px;
+  padding: 30px 60px;
+  flex-wrap: wrap; /* important */
+}
+
+/* CARD */
+.card {
+  flex: 1;
+  min-width: 300px; /* prevents squishing */
+  background: #f7f3ec;
+  padding: 30px;
+  border-radius: 25px;
+}
+
+.card h2 {
+  font-size: 30px;
+  margin: 10px 0 20px;
+}
+
+.label {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #4a7c6d;
+}
+
+/* MESSAGE BOX */
+.message {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #efebe4;
+  padding: 18px;
+  border-radius: 18px;
+  margin-top: 15px;
+  gap: 10px;
+}
+
+.message p {
+  margin-top: 5px;
+  font-size: 14px;
+  color: #555;
+  max-width: 400px;
+}
+
+.time {
+  background: #dde7e2;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #2c6e5b;
+  white-space: nowrap;
+}
+
+/* FORM */
+label {
+  display: block;
+  margin-top: 15px;
+  font-size: 13px;
+  color: #555;
+}
+
+select,
+textarea {
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: #eee;
+}
+
+textarea {
+  height: 120px;
+  resize: none;
+}
+
+/* BUTTON */
+.btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(90deg, #1fa37a, #2dc39b);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* ========================= */
+/* 📱 RESPONSIVE */
+/* ========================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .navbar {
+    padding: 20px 30px;
+  }
+
+  .hero {
+    margin: 20px 30px;
+    padding: 40px;
+  }
+
+  .container {
+    padding: 30px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px 20px;
+  }
+
+  nav a {
+    margin-left: 15px;
+    font-size: 14px;
+  }
+
+  .hero {
+    margin: 15px 20px;
+    padding: 30px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .container {
+    flex-direction: column; /* stack cards */
+    padding: 20px;
+  }
+
+  .message {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .time {
+    margin-top: 8px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .hero {
+    padding: 25px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .card h2 {
+    font-size: 22px;
+  }
+}

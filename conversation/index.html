@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Messaging UI</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">
+    <div class="logo-box">H</div>
+    <span>HelpHub AI</span>
+  </div>
+  <nav>
+    <a href="#">Dashboard</a>
+    <a href="#">Explore</a>
+    <a href="#" class="active">Messages</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <p class="label">INTERACTION / MESSAGING</p>
+  <h1>Keep support moving through direct communication.</h1>
+  <p class="sub">
+    Basic messaging gives helpers and requesters a clear follow-up path once a match happens.
+  </p>
+</section>
+
+<!-- MAIN -->
+<section class="container">
+
+  <!-- LEFT -->
+  <div class="card">
+    <p class="label">CONVERSATION STREAM</p>
+    <h2>Recent messages</h2>
+
+    <div class="message">
+      <div>
+        <strong>Ayesha Khan → Sara Noor</strong>
+        <p>I checked your portfolio request. Share the breakpoint screenshots and I can suggest fixes.</p>
+      </div>
+      <span class="time">09:45 AM</span>
+    </div>
+
+    <div class="message">
+      <div>
+        <strong>Hassan Ali → Ayesha Khan</strong>
+        <p>Your event poster concept is solid. I would tighten the CTA and reduce the background texture.</p>
+      </div>
+      <span class="time">11:10 AM</span>
+    </div>
+
+  </div>
+
+  <!-- RIGHT -->
+  <div class="card">
+    <p class="label">SEND MESSAGE</p>
+    <h2>Start a conversation</h2>
+
+    <label>To</label>
+    <select>
+      <option>Ayesha Khan</option>
+    </select>
+
+    <label>Message</label>
+    <textarea placeholder="Share support details, ask for files, or suggest next steps."></textarea>
+
+    <button class="btn">Send</button>
+  </div>
+
+</section>
+
+</body>
+</html>

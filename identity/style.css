@@ -1,0 +1,240 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: #f4efe6;
+  color: #222;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-box {
+  width: 40px;
+  height: 40px;
+  background: #1fa37a;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+nav a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: #666;
+  font-weight: 500;
+}
+
+nav .active {
+  background: #e3efe9;
+  padding: 6px 14px;
+  border-radius: 20px;
+  color: #1fa37a;
+}
+
+/* HERO */
+.profile-hero {
+  margin: 20px 60px;
+  padding: 40px;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #1c2d2a, #2d3c38);
+  color: white;
+}
+
+.profile-hero .label {
+  font-size: 12px;
+  letter-spacing: 2px;
+  opacity: 0.7;
+}
+
+.profile-hero h1 {
+  font-size: 48px;
+  margin: 10px 0;
+}
+
+.profile-hero .sub {
+  opacity: 0.8;
+}
+
+/* MAIN */
+.container {
+  display: flex;
+  gap: 30px;
+  padding: 30px 60px;
+  flex-wrap: wrap; /* important */
+}
+
+/* CARD */
+.card {
+  flex: 1;
+  min-width: 300px; /* prevents breaking */
+  background: #f7f3ec;
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.card h2 {
+  margin: 10px 0 20px;
+  font-size: 28px;
+}
+
+.label {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #4a7c6d;
+}
+
+/* ROW */
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 0;
+}
+
+/* TAGS */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.tags span {
+  background: #e4eee8;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+/* SECTION */
+.section {
+  margin-top: 20px;
+}
+
+/* FORM */
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  margin: 10px 0 5px;
+  color: #555;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+  background: #eee;
+}
+
+/* BUTTON */
+.btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(90deg, #1fa37a, #2dc39b);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* ========================= */
+/* 📱 RESPONSIVE */
+/* ========================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .navbar {
+    padding: 20px 30px;
+  }
+
+  .profile-hero {
+    margin: 20px 30px;
+    padding: 35px;
+  }
+
+  .container {
+    padding: 30px;
+  }
+
+  .profile-hero h1 {
+    font-size: 38px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px 20px;
+  }
+
+  nav a {
+    margin-left: 15px;
+    font-size: 14px;
+  }
+
+  .profile-hero {
+    margin: 15px 20px;
+    padding: 30px;
+  }
+
+  .profile-hero h1 {
+    font-size: 28px;
+  }
+
+  .container {
+    flex-direction: column; /* stack cards */
+    padding: 20px;
+  }
+
+  .form-row {
+    flex-direction: column; /* stack inputs */
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .profile-hero {
+    padding: 25px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .card h2 {
+    font-size: 22px;
+  }
+}

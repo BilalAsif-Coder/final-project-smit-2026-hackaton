@@ -1,0 +1,182 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #dfe7e2, #e9d8c5);
+  padding: 40px;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, #1c2b2f, #2c3e3f);
+  color: white;
+  padding: 40px;
+  border-radius: 20px;
+  margin-bottom: 30px;
+}
+
+.label {
+  font-size: 12px;
+  opacity: 0.7;
+  margin-bottom: 10px;
+}
+
+.tags span {
+  font-size: 12px;
+  margin-right: 10px;
+  opacity: 0.8;
+}
+
+.tags .green {
+  color: #2ecc71;
+}
+
+.hero h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 15px 0;
+}
+
+.sub {
+  opacity: 0.7;
+  max-width: 600px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+/* CARDS */
+.card {
+  background: #f6f3ef;
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.small {
+  height: 120px;
+}
+
+.section-title {
+  font-size: 12px;
+  color: #6c7a7a;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+/* PROFILE */
+.profile {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  background: #1abc9c;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.avatar.orange {
+  background: linear-gradient(135deg, #ff8a00, #ff5e62);
+}
+
+/* CHIPS */
+.chips {
+  margin-top: 15px;
+}
+
+.chips span {
+  background: #e5e7e6;
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin-right: 10px;
+  font-size: 12px;
+}
+
+/* ACTIONS */
+.actions {
+  margin-top: 15px;
+}
+
+button {
+  border: none;
+  padding: 12px 18px;
+  border-radius: 20px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.primary {
+  background: #1abc9c;
+  color: white;
+}
+
+.secondary {
+  background: #e5e7e6;
+}
+
+/* RIGHT */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+/* HELPERS */
+.helper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 15px;
+  margin-top: 15px;
+}
+
+.helper h4 {
+  font-size: 14px;
+}
+
+.helper p {
+  font-size: 12px;
+  opacity: 0.6;
+}
+
+.badge {
+  background: #e5e7e6;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 26px;
+  }
+}
